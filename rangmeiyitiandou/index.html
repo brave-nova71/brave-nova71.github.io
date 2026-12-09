@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心volg_溏心volg日常记录_溏心volg生活方式分享</title>
+<meta name="description" content="溏心volg官方品牌站，记录溏心volg的生活日常与温柔瞬间，分享溏心volg的镜头故事、生活美学与陪伴方式，带你走进溏心volg的慢生活世界。">
+<meta name="keywords" content="溏心volg,溏心volg日常,溏心volg生活,溏心volg记录,溏心volg分享">
+<meta property="og:title" content="溏心volg_溏心volg日常记录_溏心volg生活方式分享">
+<meta property="og:description" content="溏心volg官方品牌站，记录溏心volg的生活日常与温柔瞬间，分享镜头故事与生活美学。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e8734a;
+  --brand-deep:#c85a34;
+  --brand-soft:#fbe6dd;
+  --ink:#2c2a33;
+  --ink-2:#575364;
+  --ink-3:#8a8598;
+  --bg:#fdfaf7;
+  --bg-2:#f6f0ea;
+  --card:#ffffff;
+  --line:#ece2d9;
+  --radius:18px;
+  --shadow:0 8px 30px rgba(200,90,52,.10);
+  --shadow-lg:0 18px 50px rgba(200,90,52,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand-deep);font-weight:700;text-transform:uppercase;margin-bottom:.6rem}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em}
+.section{padding:84px 0}
+.section-head{max-width:720px;margin:0 auto 48px;text-align:center}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.15rem);margin-bottom:14px}
+.section-head p{color:var(--ink-2);font-size:1rem}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(253,250,247,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:70px}
+.logo{font-weight:800;font-size:1.28rem;color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--ink)}
+.nav-links{display:flex;gap:6px;align-items:center}
+.nav-links a{padding:8px 14px;border-radius:99px;font-size:.94rem;color:var(--ink-2);transition:.25s;font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a.active{color:var(--brand-deep);background:var(--brand-soft)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:99px;font-weight:600;font-size:.92rem;transition:.25s;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(232,115,74,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-deep);background:transparent}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft)}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);align-items:center;justify-content:center;background:var(--card)}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.3s}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.3s}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{padding:76px 0 0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.35rem);font-weight:800;letter-spacing:.01em;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);margin-bottom:30px;max-width:560px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.hero-stats{display:flex;gap:36px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats small{color:var(--ink-3);font-size:.84rem}
+.hero-visual{position:relative}
+.hero-visual .main-img{border-radius:28px;box-shadow:var(--shadow-lg);aspect-ratio:4/4.6;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-18px;bottom:32px;background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:14px 20px;display:flex;align-items:center;gap:12px;font-size:.9rem;font-weight:600}
+.hero-badge i{width:38px;height:38px;border-radius:50%;background:var(--brand-soft);display:flex;align-items:center;justify-content:center;color:var(--brand-deep);font-style:normal;font-weight:800}
+.hero-band{margin-top:70px;background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0}
+.hero-band .wrap{display:flex;flex-wrap:wrap;gap:18px 46px;justify-content:space-between;align-items:center;color:var(--ink-2);font-size:.92rem;font-weight:500}
+.hero-band .wrap span::before{content:"◦";color:var(--brand);margin-right:8px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s}
+.about-img:hover img{transform:scale(1.04)}
+.about-txt h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:18px}
+.about-txt p{color:var(--ink-2);margin-bottom:16px}
+.tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.tag{padding:7px 16px;background:var(--brand-soft);color:var(--brand-deep);border-radius:99px;font-size:.84rem;font-weight:600;transition:.25s;border:1px solid transparent}
+.tag:hover,.tag.selected{background:var(--brand);color:#fff}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:40px}
+.chip{padding:9px 20px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-size:.9rem;font-weight:600;transition:.25s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .date-pill{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--brand-deep);font-size:.76rem;font-weight:700;padding:5px 12px;border-radius:99px}
+.card-body{padding:22px 22px 18px;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;margin-bottom:10px}
+.card-body p{color:var(--ink-2);font-size:.92rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+.like-btn{display:inline-flex;align-items:center;gap:6px;color:var(--ink-3);font-size:.86rem;font-weight:600;padding:5px 10px;border-radius:99px;transition:.25s}
+.like-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.like-btn.liked{color:var(--brand-deep)}
+.like-btn.liked .heart{transform:scale(1.15)}
+.heart{display:inline-block;transition:transform .3s}
+.no-result{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:50px 0;font-size:.95rem}
+
+/* story / timeline */
+.story{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{position:relative;max-width:840px;margin:0 auto}
+.timeline::before{content:"";position:absolute;left:20px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--brand-soft))}
+.tl-item{position:relative;padding:0 0 38px 58px}
+.tl-item::before{content:"";position:absolute;left:12px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--card);border:3px solid var(--brand)}
+.tl-item h3{font-size:1.06rem;margin-bottom:6px}
+.tl-item time{font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.06em}
+.tl-item p{color:var(--ink-2);font-size:.94rem;margin-top:6px}
+
+/* moments: 图文互动 */
+.moments-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.moment{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:grid;grid-template-columns:180px 1fr;transition:box-shadow .3s}
+.moment:hover{box-shadow:var(--shadow)}
+.moment img{height:100%;object-fit:cover;width:100%}
+.moment-body{padding:20px}
+.moment-body h3{font-size:1.02rem;margin-bottom:8px}
+.moment-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:14px}
+.moment-tools{display:flex;gap:10px;flex-wrap:wrap}
+.moment-tools button{font-size:.8rem;font-weight:700;padding:6px 13px;border-radius:99px;border:1px solid var(--line);color:var(--ink-2);transition:.22s;background:var(--bg)}
+.moment-tools button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.moment-tools button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* faq */
+.faq-list{max-width:840px;margin:0 auto}
+.faq{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:14px;overflow:hidden;transition:border-color .25s}
+.faq.open{border-color:var(--brand)}
+.faq-q{width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-size:1rem;font-weight:650;color:var(--ink)}
+.faq-q i{font-style:normal;color:var(--brand);font-size:1.2rem;transition:transform .3s;flex-shrink:0}
+.faq.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;padding:0 22px;color:var(--ink-2);font-size:.94rem}
+.faq.open .faq-a{max-height:320px;padding-bottom:20px}
+
+/* newsletter + footer */
+.cta{background:linear-gradient(135deg,var(--brand) 0%,#f08a5c 60%,#f6a97e 100%);color:#fff;border-radius:28px;padding:52px 44px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;box-shadow:var(--shadow-lg)}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:12px;color:#fff}
+.cta p{opacity:.94;font-size:.98rem}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input{flex:1;min-width:180px;border:none;border-radius:99px;padding:14px 20px;font-size:.95rem;font-family:inherit;color:var(--ink)}
+.cta-form input:focus{outline:3px solid rgba(255,255,255,.6)}
+.cta-form .btn{background:var(--ink);color:#fff;white-space:nowrap}
+.cta-form .btn:hover{background:#1d1b23}
+.form-msg{width:100%;font-size:.86rem;margin-top:4px;min-height:1.2em;color:#fff;font-weight:600}
+
+footer{background:#231f2a;color:#cfc8da;padding:66px 0 30px;margin-top:84px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:38px}
+footer .logo{color:#fff;margin-bottom:14px;display:block}
+footer p{font-size:.9rem;color:#a9a1b8;line-height:1.8}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:16px}
+footer li{margin-bottom:10px;font-size:.9rem}
+footer li a{color:#a9a1b8;transition:.2s}
+footer li a:hover{color:#f6a97e}
+.footer-bottom{margin-top:44px;padding-top:24px;border-top:1px solid #3a3444;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8d8599}
+.social{display:flex;gap:12px;margin-top:18px}
+.social button{width:38px;height:38px;border-radius:50%;background:#332d3d;color:#cfc8da;display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;transition:.25s}
+.social button:hover{background:var(--brand);color:#fff}
+
+/* toast & top */
+.toast{position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);background:var(--ink);color:#fff;padding:13px 26px;border-radius:99px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.35s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:24px;bottom:28px;width:48px;height:48px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(14px);transition:.35s;z-index:120}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(35,31,42,.55);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:.3s;z-index:300}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{background:var(--card);border-radius:22px;padding:34px;width:min(480px,100%);box-shadow:var(--shadow-lg);transform:translateY(16px);transition:.3s}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{font-size:1.22rem;margin-bottom:10px}
+.modal-card p{color:var(--ink-2);font-size:.94rem;margin-bottom:20px}
+.modal-card textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-family:inherit;font-size:.92rem;resize:vertical;margin-bottom:16px}
+.modal-card textarea:focus{outline:2px solid var(--brand);border-color:transparent}
+.modal-close{position:absolute;top:14px;right:16px;font-size:1.4rem;color:#fff;background:rgba(0,0,0,.25);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.modal-row{display:flex;gap:12px;justify-content:flex-end}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:36px}
+  .hero-visual{max-width:520px}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr;padding:40px 30px}
+  .moments-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .section{padding:60px 0}
+  .nav{height:62px}
+  .nav-links{position:absolute;top:62px;left:0;right:0;background:var(--card);flex-direction:column;align-items:stretch;padding:10px 4vw 18px;box-shadow:var(--shadow);border-bottom:1px solid var(--line);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 16px;font-size:1rem}
+  .menu-toggle{display:flex}
+  .nav-actions .btn{display:none}
+  .card-grid{grid-template-columns:1fr}
+  .moment{grid-template-columns:1fr}
+  .moment img{height:200px}
+  .hero{padding-top:48px}
+  .hero-stats{gap:24px}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .cta-form input{min-width:100%}
+  .to-top{right:16px;bottom:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="溏心volg 首页">溏心<span>volg</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" class="active">关于溏心</a>
+      <a href="#notes">日常记录</a>
+      <a href="#story">温柔时间线</a>
+      <a href="#moments">镜头瞬间</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="copyBtn" type="button">分享链接</button>
+      <button class="btn btn-primary" id="joinBtn" type="button">加入陪伴</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Slow Living · Warm Lens</span>
+        <h1>让每一天都带一点<em>溏心</em>的温柔</h1>
+        <p class="lead">溏心volg 用镜头记录慢下来的生活：一杯温热的奶茶、一扇透光的窗、一段不赶时间的散步。溏心volg 相信，生活不必被切成整齐的块，半熟的柔软刚刚好。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#notes">看看今天的溏心volg</a>
+          <a class="btn btn-ghost" href="#about">了解背后的故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320<small>+</small></b><small>溏心volg 影像日记</small></div>
+          <div><b>48<small>万</small></b><small>陪伴观看的日常</small></div>
+          <div><b>6<small>年</small></b><small>持续记录的温柔</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="main-img" src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=900&q=80" alt="溏心volg 在午后窗边记录温柔生活">
+        <div class="hero-badge"><i>溏</i><span>今日更新 · 溏心volg 第 320 期</span></div>
+      </div>
+    </div>
+    <div class="hero-band">
+      <div class="wrap">
+        <span>溏心volg 慢生活影像</span>
+        <span>日常美学记录</span>
+        <span>镜头里的温柔瞬间</span>
+        <span>陪伴式生活分享</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=80" alt="溏心volg 生活美学场景中的温暖光影像">
+      </div>
+      <div class="about-txt">
+        <span class="eyebrow">About Tangxin Volg</span>
+        <h2>溏心volg，是一个关于慢下来的生活邀约</h2>
+        <p>溏心volg 起源于一个人的镜头练习：把人潮汹涌里被忽略的小事，一点点收进画面。后来，这些溏心volg 片段被发现、被留言、被期待，于是就有了更完整的记录方式。</p>
+        <p>溏心volg 不追逐热点，也不刻意制造情绪。我们更愿意把镜头留给早餐的蒸汽、傍晚的橘色天光、以及一个人认真生活的样子。溏心volg 的每一期内容，都尽量保持真实、缓慢、可被反复观看。</p>
+        <p>我们把这些日常称作「溏心时刻」——外层是日常的秩序，内里是半熟的柔软。溏心volg 想做的，就是陪你确认：平凡的日子，也值得被认真收藏。</p>
+        <div class="tag-row">
+          <span class="tag">慢生活影像</span>
+          <span class="tag">日常记录</span>
+          <span class="tag">温柔陪伴</span>
+          <span class="tag">生活美学</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="section" id="notes" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Daily Notes</span>
+        <h2>溏心volg 日常记录</h2>
+        <p>按心情筛选你想看的溏心volg 片段，每一条都来自真实的日常切片。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="food" type="button">早餐与厨房</button>
+        <button class="chip" data-filter="walk" type="button">散步与街头</button>
+        <button class="chip" data-filter="light" type="button">窗边光影</button>
+        <button class="chip" data-filter="talk" type="button">深夜絮语</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="food">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80" alt="溏心volg 记录清晨厨房里的一碗热汤面">
+            <span class="date-pill">12月 · 清晨</span>
+          </div>
+          <div class="card-body">
+            <h3>一碗热汤面里的溏心volg</h3>
+            <p>把鸡蛋煮到恰好微溏，汤面冒着白汽。溏心volg 在这一期里没有多说话，只让镜头安静地看着水开。</p>
+            <div class="card-meta">
+              <span>早餐与厨房</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="walk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="溏心volg 记录傍晚街头散步时的橙红色天光">
+            <span class="date-pill">12月 · 黄昏</span>
+          </div>
+          <div class="card-body">
+            <h3>下班后绕远路的那十分钟</h3>
+            <p>溏心volg 把回家的路线改成了河边，落日恰好落在桥的缝隙里。原来慢一点也不算浪费。</p>
+            <div class="card-meta">
+              <span>散步与街头</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80" alt="溏心volg 拍摄的窗边光影与植物一角">
+            <span class="date-pill">12月 · 午后</span>
+          </div>
+          <div class="card-body">
+            <h3>窗边的光，也有自己的作息</h3>
+            <p>溏心volg 观察了一整天的光，从浅金到蜂蜜色。房间没有变，是时间在流动。</p>
+            <div class="card-meta">
+              <span>窗边光影</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489145143814-3f48c79b0f5b?auto=format&fit=crop&w=800&q=80" alt="溏心volg 深夜记录时桌上的灯光与笔记本">
+            <span class="date-pill">11月 · 深夜</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜絮语：允许自己慢一点</h3>
+            <p>这一期溏心volg 没有画面切换，只有一盏灯和一段话。写给那些还在加班的你。</p>
+            <div class="card-meta">
+              <span>深夜絮语</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">312</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=800&q=80" alt="溏心volg 记录的周末烘焙与咖啡时光">
+            <span class="date-pill">11月 · 周末</span>
+          </div>
+          <div class="card-body">
+            <h3>周末烘焙：把甜度调低一点</h3>
+            <p>溏心volg 试了第三次配方，终于找到刚好的半甜。厨房里飘着黄油味，时间也被拉长了。</p>
+            <div class="card-meta">
+              <span>早餐与厨房</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="溏心volg 拍摄的清晨湖边薄雾与柔和天光">
+            <span class="date-pill">11月 · 清晨</span>
+          </div>
+          <div class="card-body">
+            <h3>晨雾散开之前，先出门看看</h3>
+            <p>溏心volg 记录了湖边最安静的二十分钟。雾气像一层溏心，把远处的山慢慢包住。</p>
+            <div class="card-meta">
+              <span>窗边光影</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart">♡</span><span class="like-count">183</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>溏心volg 的温柔时间线</h2>
+        <p>从第一次举起相机，到今天被很多人记住，溏心volg 走得不快，但每一步都被认真对待。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2020 年 · 春</time>
+          <h3>第一支溏心volg 诞生</h3>
+          <p>用一台旧相机拍下厨房里的蛋液与热水，画面晃动、光线普通，却第一次让「记录日常」变成习惯。</p>
+        </div>
+        <div class="tl-item">
+          <time>2021 年 · 秋</time>
+          <h3>溏心volg 开始有固定节奏</h3>
+          <p>确定每周更新一次，把散步、做饭、读信都纳入镜头。观众的留言成了溏心volg 继续拍下去的理由。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023 年 · 夏</time>
+          <h3>把镜头交给更多普通人</h3>
+          <p>溏心volg 发起「你的溏心时刻」征集，收到上千段生活切片，也让这个记录计划不再只是一个人的自白。</p>
+        </div>
+        <div class="tl-item">
+          <time>2025 年 · 冬</time>
+          <h3>溏心volg 影像日记第 300 期</h3>
+          <p>回看五年的素材，我们发现真正打动人的从来不是风景，而是认真生活时的表情。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026 年 · 现在</time>
+          <h3>继续做慢一点的内容</h3>
+          <p>溏心volg 仍然保持长镜头与真实收音，坚持不加速、不喧哗，把每一个日常时刻留得再久一些。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOMENTS / 交互图文 -->
+  <section class="section" id="moments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Moments</span>
+        <h2>镜头里的溏心瞬间</h2>
+        <p>收藏喜欢的片段，留下一点反馈，让溏心volg 知道你想多看哪一类日常。</p>
+      </div>
+      <div class="moments-grid">
+
+        <article class="moment">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=600&q=80" alt="溏心volg 记录的一杯热饮与清晨桌面">
+          <div class="moment-body">
+            <h3>热饮与清晨的第一缕光</h3>
+            <p>六点四十分，水壶刚响。溏心volg 把杯子放在光里，等它慢慢变温。这一小段安静，是一天的开头。</p>
+            <div class="moment-tools">
+              <button type="button" class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button type="button" class="like-mini" data-count="64" aria-pressed="false">♡ 64</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="moment">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="溏心volg 拍摄的街角小店与暖色橱窗">
+          <div class="moment-body">
+            <h3>街角小店的那盏暖灯</h3>
+            <p>溏心volg 路过一家没有招牌的店，橱窗里亮着橘色的灯。老板说，这盏灯已经亮了十三年。</p>
+            <div class="moment-tools">
+              <button type="button" class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button type="button" class="like-mini" data-count="87" aria-pressed="false">♡ 87</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="moment">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="溏心volg 记录的山间清晨与薄雾暖光">
+          <div class="moment-body">
+            <h3>山间薄雾，像一层溏心</h3>
+            <p>车里放着低音量的歌，溏心volg 停在山路转弯处。雾气没有散，天却慢慢亮了。</p>
+            <div class="moment-tools">
+              <button type="button" class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button type="button" class="like-mini" data-count="112" aria-pressed="false">♡ 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="moment">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="溏心volg 记录的傍晚餐桌与朋友相聚">
+          <div class="moment-body">
+            <h3>一顿不赶时间的晚饭</h3>
+            <p>溏心volg 和朋友围坐，慢慢做菜、慢慢聊天。桌上有热气，窗外有风，谁也没有先离开。</p>
+            <div class="moment-tools">
+              <button type="button" class="fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button type="button" class="like-mini" data-count="95" aria-pressed="false">♡ 95</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅溏心volg 的慢生活来信</h2>
+          <p>每周一封，分享本周的溏心volg 影像、散步路线和一句想对你说的话。不打扰，只在想念时出现。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="留下你的邮箱" aria-label="邮箱地址">
+          <button class="btn" type="submit">订阅</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于溏心volg 的常见问答</h2>
+        <p>你想知道的，也许这里已经写好了。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">溏心volg 多久更新一次？<i>+</i></button>
+          <div class="faq-a">溏心volg 目前保持每周更新一次的节奏，通常在周末发布。遇到季节变化或特别记录时，会有额外的短片和图文补充。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">溏心volg 的内容是真实拍摄的吗？<i>+</i></button>
+          <div class="faq-a">是的。溏心volg 坚持真实收音与自然光拍摄，不刻意重建场景、不压缩时间线，希望保留生活原本的呼吸感。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的日常片段吗？<i>+</i></button>
+          <div class="faq-a">当然可以。溏心volg 长期开放「你的溏心时刻」征集，欢迎分享你的散步、厨房、窗边光影，我们会挑选合适的内容一起呈现。</div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">订阅来信会收到广告吗？<i>+</i></button>
+          <div class="faq-a">不会。溏心volg 的来信只包含影像日记、生活观察与推荐内容，你可以随时一键退订，我们尊重每一次选择。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo">溏心<span style="color:#f6a97e">volg</span></a>
+        <p>溏心volg 用镜头记录慢下来的生活，把日常里半熟的温柔留下来，陪你一起认真过日子。</p>
+        <div class="social">
+          <button type="button" aria-label="分享溏心volg" onclick="showToast('链接已准备好，可复制分享')">分</button>
+          <button type="button" aria-label="收藏溏心volg" onclick="showToast('已加入你的收藏夹')">藏</button>
+          <button type="button" aria-label="回到顶部" onclick="window.scrollTo({top:0,behavior:'smooth'})">顶</button>
+        </div>
+      </div>
+      <div>
+        <h4>探索溏心volg</h4>
+        <ul>
+          <li><a href="#about">关于溏心</a></li>
+          <li><a href="#notes">日常记录</a></li>
+          <li><a href="#story">温柔时间线</a></li>
+          <li><a href="#moments">镜头瞬间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#notes">早餐与厨房</a></li>
+          <li><a href="#notes">散步与街头</a></li>
+          <li><a href="#notes">窗边光影</a></li>
+          <li><a href="#notes">深夜絮语</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与参与</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#faq">订阅来信</a></li>
+          <li><a href="#top">合作联系</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心volg · 慢生活影像记录</span>
+      <span>用心记录每一个半熟而温柔的日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-card" style="position:relative">
+    <button class="modal-close" id="closeModal" type="button" aria-label="关闭">×</button>
+    <h3 id="joinTitle">加入溏心volg 的陪伴计划</h3>
+    <p>留下你想对溏心volg 说的话，或分享一个属于你的溏心时刻。我们会认真读完每一条。</p>
+    <textarea id="joinText" placeholder="例如：今天傍晚的云很像溏心蛋，我想把它记下来。"></textarea>
+    <div class="modal-row">
+      <button class="btn btn-ghost" id="cancelModal" type="button">再想想</button>
+      <button class="btn btn-primary" id="sendModal" type="button">发送</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      navLinks.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  window.showToast = function(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  };
+
+  /* ---- 复制分享链接 ---- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，去分享溏心volg 吧'); })
+      .catch(function(){ showToast('链接已准备好：' + url); });
+    } else {
+      showToast('链接已准备好：' + url);
+    }
+  });
+
+  /* ---- 卡片筛选 ---- */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? 'flex' : 'none';
+      });
+    });
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = btn.querySelector('.like-count');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(count.textContent, 10) || 0;
+      n = liked ? n + 1 : Math.max(0, n - 1);
+      count.textContent = n;
+      heart.textContent = liked ? '♥' : '♡';
+    });
+  });
+
+  /* ---- 收藏 + 小点赞 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏这段溏心瞬间' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.like-mini').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+    });
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var q = faq.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = faq.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        faq.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- 订阅 ---- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请填写一个有效的邮箱地址～';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，溏心volg 的来信会在周末抵达。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢你的陪伴');
+  });
+
+  /* ---- 弹窗 ---- */
+  var modal = document.getElementById('joinModal');
+  var joinText = document.getElementById('joinText');
+  function openModal(){
+    modal.classList.add('show');
+    setTimeout(function(){ joinText.focus(); }, 120);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('cancelModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.getElementById('sendModal').addEventListener('click', function(){
+    if(joinText.value.trim().length < 4){
+      showToast('再多写几个字吧，我们想听你说');
+      return;
+    }
+    closeModal();
+    joinText.value = '';
+    showToast('已收到你的溏心时刻，谢谢你');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = ['about','notes','story','moments','faq'].map(function(id){ return document.getElementById(id); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'about';
+    sections.forEach(function(s){
+      if(s && s.offsetTop <= pos) current = s.id;
+    });
+    document.querySelectorAll('.nav-links a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "url": "https://example.com/",
+      "name": "溏心volg",
+      "description": "溏心volg 慢生活影像记录，分享日常温柔瞬间与生活美学。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/search?q={query}",
+        "query-input": "required name=query"
+      }
+    },
+    {
+      "@type": "Brand",
+      "@id": "#brand",
+      "name": "溏心volg",
+      "description": "溏心volg 是以慢生活影像与日常记录为核心的品牌，关注平凡日子里的温柔细节。",
+      "logo": "https://example.com/logo.png",
+      "slogan": "让每一天都带一点溏心的温柔"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "溏心volg 多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "溏心volg 目前保持每周更新一次的节奏，通常在周末发布。"}
+        },
+        {
+          "@type": "Question",
+          "name": "溏心volg 的内容是真实拍摄的吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "溏心volg 坚持真实收音与自然光拍摄，不刻意重建场景。"}
+        },
+        {
+          "@type": "Question",
+          "name": "可以投稿自己的日常片段吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，溏心volg 长期开放你的溏心时刻征集。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
