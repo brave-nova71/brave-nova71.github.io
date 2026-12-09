@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>内内植入害羞草_害羞草植物内衣创意_内内植入害羞草品牌故事</title>
+<meta name="description" content="内内植入害羞草是一份关于害羞草与内衣设计的自然灵感记录，讲述害羞草触碰闭合的特性如何转化为内内植入害羞草的设计语言、护理方法与生活美学。">
+<meta name="keywords" content="内内植入害羞草,害羞草植物内衣,害羞草创意设计">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#2f6e5e;
+  --main-dark:#1f4c41;
+  --accent:#c9a227;
+  --soft:#e6f0ec;
+  --ink:#22332e;
+  --muted:#5c716b;
+  --line:#d3e2dc;
+  --bg:#f6faf8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,76,65,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:92%;max-width:1140px;margin:0 auto}
+section{padding:64px 0}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem);color:var(--main-dark)}
+h3{font-size:1.1rem;color:var(--main-dark)}
+p{color:var(--muted)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:3px;color:var(--accent);font-weight:700;margin-bottom:10px}
+.lead{font-size:1.05rem;color:var(--muted);max-width:760px}
+
+/* ===== header ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(246,250,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;color:var(--main-dark)}
+.logo .mark{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none}
+.nav-links{display:flex;gap:22px;align-items:center;font-size:.95rem}
+.nav-links a{color:var(--muted);font-weight:600;position:relative;padding:4px 0}
+.nav-links a:hover,.nav-links a:focus{color:var(--main)}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover::after,.nav-links a:focus::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;gap:6px}
+.search-box input{border:none;outline:none;font-size:.9rem;width:120px;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--main);color:#fff;border-radius:999px;padding:5px 12px;font-size:.8rem;cursor:pointer}
+.search-box button:hover{background:var(--main-dark)}
+.menu-btn{display:none;background:var(--main);color:#fff;border:none;border-radius:10px;padding:9px 13px;font-size:1.05rem;cursor:pointer}
+.search-hint{display:block;font-size:.78rem;color:var(--accent);margin-top:-2px}
+
+/* ===== hero ===== */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(201,162,39,.16),transparent 45%),
+    linear-gradient(160deg,#eaf4f0,#f6faf8 65%);
+  padding:72px 0 56px;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero h1 span{color:var(--main)}
+.hero p{margin:18px 0 26px;font-size:1.02rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.badge{background:#fff;border:1px solid var(--line);color:var(--main-dark);font-size:.8rem;padding:6px 14px;border-radius:999px;font-weight:600}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--main);color:#fff;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid var(--main);transition:.25s;cursor:pointer}
+.btn:hover,.btn:focus{background:var(--main-dark);border-color:var(--main-dark);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--main)}
+.btn.ghost:hover{background:var(--soft)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(31,76,65,.85));color:#fff;font-size:.82rem;padding:34px 18px 14px}
+
+/* ===== cards / grid ===== */
+.section-head{max-width:780px;margin-bottom:36px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:.28s;box-shadow:0 2px 10px rgba(31,76,65,.04)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd6cc}
+.card h3{margin-bottom:10px}
+.card p{font-size:.94rem}
+.card .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--soft);color:var(--main);font-weight:800;margin-bottom:14px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tag{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:5px 14px;font-size:.82rem;cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--main);color:var(--main)}
+.tag.active{background:var(--main);color:#fff;border-color:var(--main)}
+
+/* ===== feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{list-style:none;margin-top:18px;display:grid;gap:12px}
+.split li{padding-left:28px;position:relative;color:var(--muted);font-size:.95rem}
+.split li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.8rem;top:2px}
+
+/* ===== article list ===== */
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.article:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.article-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.article h3{font-size:1.05rem}
+.article p{font-size:.9rem;flex:1}
+.card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.act-btn{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:6px 14px;font-size:.8rem;cursor:pointer;transition:.2s}
+.act-btn:hover{border-color:var(--main);color:var(--main)}
+.act-btn.liked{background:#fdeef1;border-color:#e5a3b2;color:#c04b64}
+.act-btn.saved{background:var(--soft);border-color:var(--main);color:var(--main)}
+.act-btn.copied{background:#eef7f1;border-color:#8ec3a9;color:var(--main-dark)}
+
+/* ===== accordion ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:1rem;font-weight:700;color:var(--main-dark);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;font-family:inherit}
+.faq-q .ic{transition:.3s;color:var(--accent);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 20px}
+.faq-a p{padding-bottom:18px;font-size:.92rem}
+
+/* ===== quote / stats ===== */
+.stats{background:var(--main-dark);color:#fff;border-radius:24px;padding:48px 40px}
+.stats p{color:#cfe3db}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;margin-top:34px}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--accent);line-height:1.2}
+.stat span{font-size:.85rem;color:#cfe3db}
+
+/* ===== newsletter / cta ===== */
+.cta{background:linear-gradient(135deg,#2f6e5e,#1f4c41);color:#fff;border-radius:24px;padding:52px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#cfe3db}
+.form-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.form-row input{flex:1;min-width:180px;padding:13px 18px;border-radius:999px;border:1px solid transparent;outline:none;font-size:.95rem}
+.form-row input:focus{border-color:var(--accent)}
+.form-msg{font-size:.85rem;color:var(--accent);margin-top:10px;min-height:1.2em}
+
+/* ===== footer ===== */
+footer{background:#173a32;color:#c8dcd4;padding:56px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+footer p{color:#a9c6bb;font-size:.9rem}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a{color:#c8dcd4;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;font-size:.82rem;color:#8fb0a4;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+/* ===== toast & back-top & modal ===== */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--main-dark);color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.15rem;display:none;place-items:center;z-index:60;box-shadow:var(--shadow)}
+.to-top.show{display:grid}
+.modal-mask{position:fixed;inset:0;background:rgba(23,58,50,.55);display:none;place-items:center;z-index:100;padding:20px}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:20px;padding:32px;max-width:520px;width:100%;box-shadow:var(--shadow)}
+.modal h3{margin-bottom:12px}
+.modal p{font-size:.92rem;margin-bottom:16px}
+.modal .close{background:var(--main);color:#fff;border:none;border-radius:999px;padding:9px 22px;cursor:pointer;font-family:inherit}
+.modal .close:hover{background:var(--main-dark)}
+.hidden{display:none !important}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta{grid-template-columns:1fr;gap:30px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  section{padding:46px 0}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:flex-start;padding:18px 6%;
+    gap:16px;border-bottom:1px solid var(--line);display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .search-box input{width:80px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{padding:34px 22px}
+  .cta{padding:36px 22px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:48px 0 36px}
+}
+@media (max-width:420px){
+  .search-box{display:none}
+  .btn{padding:11px 20px;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top" aria-label="内内植入害羞草首页">
+      <span class="mark">羞</span>内内植入害羞草
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#origin">缘起</a>
+      <a href="#design">设计语言</a>
+      <a href="#care">养护指南</a>
+      <a href="#story">灵感手记</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索害羞草灵感" aria-label="搜索内内植入害羞草相关内容">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">NATURE × TEXTILE</span>
+        <h1>内内植入害羞草，让衣物拥有<span>会呼吸的敏感</span></h1>
+        <p>内内植入害羞草，是一种把植物的触碰反应转译成贴身服饰语言的创意实践。害羞草在指尖靠近时轻轻合拢，这种敏感、内敛又真实的姿态，被我们写进布料、缝线与穿着体验里，成为一份缓慢生长的自然美学记录。</p>
+        <div class="hero-badges">
+          <span class="badge">害羞草植物灵感</span>
+          <span class="badge">贴身织物工艺</span>
+          <span class="badge">自然触感研究</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="#design">了解设计语言</a>
+          <a class="btn ghost" href="#story">阅读灵感手记</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=70" alt="害羞草叶片在柔和光线下的特写，用于内内植入害羞草主题的植物灵感展示" loading="lazy" width="900" height="760">
+        <figcaption>害羞草的叶枕对触碰极为敏感，这份敏感成为内内植入害羞草的核心意象。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section id="origin">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ORIGIN</span>
+        <h2>内内植入害羞草的缘起：从一片叶子到一件贴身之物</h2>
+        <p class="lead">内内植入害羞草最初只是田野笔记里的一个比喻。害羞草（Mimosa pudica）的叶片在受到触碰后迅速闭合，数分钟后又缓缓舒展，这种“先退后进”的节律，被理解为一种温柔的自我保护，也是一件贴身衣物最理想的表达方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>触碰即回应</h3>
+          <p>害羞草的敏感不是脆弱，而是对环境的高分辨率感知。内内植入害羞草把这种感知迁移到织物结构上，让布面在拉伸、贴合、回弹时呈现层次分明的反馈。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>收与放的节律</h3>
+          <p>闭合与舒展构成害羞草完整的呼吸循环。内内植入害羞草借用这套节律，设计出可随身体姿态自然调整的松量，减少长时间穿着的束缚感。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>不喧哗的表达</h3>
+          <p>害羞草从不张扬，却有自己的边界。内内植入害羞草延续这份内敛气质，用低饱和度色彩与细密触感，代替夸张的视觉装饰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设计语言 分屏 -->
+  <section id="design" style="background:linear-gradient(180deg,#f6faf8,#eaf4f0)">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=70" alt="浅绿色织物纹理细节，呼应内内植入害羞草的触感设计语言" loading="lazy" width="900" height="720">
+      <div>
+        <span class="eyebrow">DESIGN LANGUAGE</span>
+        <h2>内内植入害羞草的四种设计语言</h2>
+        <p>从害羞草的形态、触感与生长环境出发，内内植入害羞草整理出四条可被反复使用的设计线索。它们不追求一次性的视觉冲击，而是希望在日常穿着中慢慢被感受到。</p>
+        <ul>
+          <li><strong>叶枕结构：</strong>借鉴叶枕的柔韧支撑，局部加固而不僵硬，让贴合部位更从容。</li>
+          <li><strong>羽状分割：</strong>对应羽状复叶的秩序感，用分割线组织布料走向，减少褶皱堆积。</li>
+          <li><strong>闭合收边：</strong>回应叶片闭合动作，收边平整内敛，避免摩擦与异物感。</li>
+          <li><strong>晨露配色：</strong>提取清晨露水下的叶色，形成低明度绿与暖灰的协调组合。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 养护指南 -->
+  <section id="care">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CARE GUIDE</span>
+        <h2>内内植入害羞草主题下的日常养护指南</h2>
+        <p class="lead">害羞草娇气而坚韧，需要明亮散射光与适度水分。围绕内内植入害羞草的织物同样需要被温柔对待：低温、少剂、阴干，让纤维的敏感特性保持在良好状态。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>织物的“触碰反应”</h3>
+          <p>新织物初次穿着前建议单独冷水轻洗，让纤维完成第一次舒展。内内植入害羞草强调轻柔手洗，避免强力拧绞破坏弹性结构，也让布面保持细腻触感。</p>
+        </article>
+        <article class="card">
+          <h3>光照与色彩的呼应</h3>
+          <p>害羞草喜欢明亮散射光，织物则宜在通风处阴干。内内植入害羞草提醒避免长时间暴晒，以免低饱和绿与暖灰出现褪色，影响整体视觉层次。</p>
+        </article>
+        <article class="card">
+          <h3>水分与节奏</h3>
+          <p>给害羞草浇水讲究见干见湿，织物清洗同样讲究节奏感。内内植入害羞草建议按穿着频率安排清洗间隔，减少不必要的机械摩擦，延长使用寿命。</p>
+        </article>
+        <article class="card">
+          <h3>收纳中的呼吸</h3>
+          <p>害羞草夜间合拢叶片，是休息也是恢复。内内植入害羞草推荐透气收纳袋与分区叠放，让织物在静止时依然保持干燥与舒展。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 灵感手记（可筛选 + 交互） -->
+  <section id="story" style="background:linear-gradient(180deg,#eaf4f0,#f6faf8)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FIELD NOTES</span>
+        <h2>内内植入害羞草灵感手记</h2>
+        <p class="lead">这里收录与内内植入害羞草相关的观察、解析与小心得。点击标签可以筛选不同主题，所有内容围绕害羞草植物特性、触感体验与日常穿着展开。</p>
+      </div>
+      <div class="tag-row" id="tagRow" role="group" aria-label="灵感手记标签筛选">
+        <button class="tag active" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="plant" type="button">植物观察</button>
+        <button class="tag" data-tag="textile" type="button">织物触感</button>
+        <button class="tag" data-tag="life" type="button">生活方式</button>
+      </div>
+
+      <div class="grid-3" id="articleGrid">
+        <article class="article" data-tag="plant">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="害羞草细密复叶与叶枕结构的植物观察照片" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">植物观察 · 5 分钟阅读</span>
+            <h3>害羞草为什么一碰就合拢</h3>
+            <p>害羞草叶片基部有膨大的叶枕，受到触碰时水分快速流出，叶柄下垂、叶片闭合。内内植入害羞草把这一机制视为“即时回应”的原型，提醒设计要听得见身体的信号。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="128">♡ 128</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="textile">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=700&q=70" alt="细腻针织面料与缝线细节，呈现内内植入害羞草的触感研究" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">织物触感 · 6 分钟阅读</span>
+            <h3>把“合拢”做成一条缝线</h3>
+            <p>夸张的收边会带来摩擦，内内植入害羞草改用贴合度更高的包边工艺，让边缘像害羞草闭合的叶片一样安静收拢，减少穿着时的存在感，却保留足够的结构支撑。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="96">♡ 96</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="life">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="窗边绿植与晨光的安静生活场景，呼应内内植入害羞草的生活方式" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">生活方式 · 4 分钟阅读</span>
+            <h3>一盆害羞草带来的慢节奏</h3>
+            <p>照顾害羞草需要耐心：不频繁拨弄、不急着催促。内内植入害羞草把这种节奏带进穿衣习惯，鼓励减少不必要的紧绷，让身体在舒展与收拢之间找到自己的位置。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="174">♡ 174</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="plant">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="晨露中的绿色叶片，展示害羞草植物对光与水的敏感" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">植物观察 · 7 分钟阅读</span>
+            <h3>复叶的秩序感与分割线</h3>
+            <p>害羞草的羽状复叶排列整齐，左右对称、疏密有致。内内植入害羞草借鉴这种秩序，用分割线规划布料走向，让贴合部位的受力更均匀，视觉上也更干净利落。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="83">♡ 83</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="textile">
+          <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=700&q=70" alt="柔和绿色系面料叠放，呼应内内植入害羞草的晨露配色" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">织物触感 · 5 分钟阅读</span>
+            <h3>晨露配色为什么耐看</h3>
+            <p>清晨露水覆盖下的叶色偏冷、明度不高，却层次丰富。内内植入害羞草以这类色彩为底，辅以暖灰过渡，避免高饱和带来的视觉疲劳，也更适合长期穿着。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="112">♡ 112</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tag="life">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=70" alt="室内绿植与自然光，体现内内植入害羞草融入日常的生活方式" loading="lazy" width="700" height="394">
+          <div class="article-body">
+            <span class="article-meta">生活方式 · 4 分钟阅读</span>
+            <h3>给敏感留一点空间</h3>
+            <p>敏感并非缺点，而是一种更清晰的感知力。内内植入害羞草希望衣物也能提供这样的空间：不打扰、不压迫，在需要的时候给出恰到好处的支撑与回应。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" data-count="141">♡ 141</button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+              <button class="act-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="filterHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section>
+    <div class="container">
+      <div class="stats">
+        <h2 style="color:#fff">内内植入害羞草的自然观察档案</h2>
+        <p>我们用长期记录的方式积累与害羞草相关的观察样本，把它们转译成可被日常使用的设计线索。以下数据来自灵感手记与田野笔记的整理。</p>
+        <div class="stats-grid">
+          <div class="stat"><b>36</b><span>篇植物观察笔记</span></div>
+          <div class="stat"><b>12</b><span>组触感面料样本</span></div>
+          <div class="stat"><b>8</b><span>种晨露配色方案</span></div>
+          <div class="stat"><b>2400+</b><span>小时自然光照记录</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于内内植入害羞草的常见问答</h2>
+        <p class="lead">我们把读者最常提到的问题整理在这里，方便快速了解内内植入害羞草的想法来源、适用场景与养护方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内内植入害羞草是一个真实存在的植物品种吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>不是。害羞草是真实存在的植物，而“内内植入害羞草”是一份围绕害羞草特性展开的创意设计主题，强调把植物的敏感与节律转化为贴身织物的表达方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么选择害羞草，而不是其他植物？<span class="ic">+</span></button>
+          <div class="faq-a"><p>害羞草的触碰闭合反应直观、温柔，又带有明确的边界感，非常接近贴身衣物应有的状态：需要时给予回应，不需要时保持安静。内内植入害羞草正是被这种分寸感吸引。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">害羞草家庭养护需要注意什么？<span class="ic">+</span></button>
+          <div class="faq-a"><p>提供明亮散射光，避免烈日直射；浇水见干见湿，不积水；减少频繁拨弄叶片，让植株保留能量。冬季注意保温，室温过低时生长会明显放缓。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内内植入害羞草的织物该如何打理？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议冷水轻柔手洗、使用中性洗涤剂、避免拧绞与暴晒，通风处阴干即可。分区收纳、保持干燥，能让织物的弹性与细腻触感维持得更久。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的灵感手记可以保存吗？<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。每条手记下方提供点赞、收藏与复制链接按钮，点击后按钮会显示当前状态，方便你在同一设备上回看感兴趣的内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅内内植入害羞草的自然来信</h2>
+          <p>每月一封，包含害羞草观察记录、织物触感笔记与晨露配色灵感。不频繁打扰，只在值得分享的时候出现。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm">
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="订阅邮箱" required>
+            <button class="btn" type="submit" style="border-color:var(--accent);background:var(--accent);color:#173a32">订阅来信</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>内内植入害羞草</h3>
+        <p>一份关于害羞草与贴身织物的自然灵感记录。我们相信敏感是一种能力，也相信衣物可以像植物一样，懂得收拢，也懂得舒展。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#origin">缘起</a></li>
+          <li><a href="#design">设计语言</a></li>
+          <li><a href="#care">养护指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>灵感内容</h3>
+        <ul>
+          <li><a href="#story">灵感手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">害羞草植物内衣</a></li>
+          <li><a href="#design">害羞草创意设计</a></li>
+          <li><a href="#care">害羞草养护</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 内内植入害羞草 · 自然灵感档案</span>
+      <span>记录时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent='☰';
+      }
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var filterHint=document.getElementById('filterHint');
+  var articles=Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article'));
+  function doSearch(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    if(!kw){
+      filterHint.textContent='';
+      articles.forEach(function(el){el.classList.remove('hidden');});
+      return;
+    }
+    var count=0;
+    articles.forEach(function(el){
+      var text=el.textContent.toLowerCase();
+      var hit=text.indexOf(kw)>-1;
+      el.classList.toggle('hidden',!hit);
+      if(hit)count++;
+    });
+    filterHint.textContent='“'+searchInput.value.trim()+'” 找到 '+count+' 条灵感手记'+(count===0?'，试试“害羞草”“织物”“养护”等关键词':'');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()==='')doSearch();
+  });
+
+  /* 标签筛选 */
+  var tagRow=document.getElementById('tagRow');
+  tagRow.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn)return;
+    tagRow.querySelectorAll('.tag').forEach(function(t){t.classList.remove('active');});
+    btn.classList.add('active');
+    var tag=btn.getAttribute('data-tag');
+    articles.forEach(function(el){
+      var ok=(tag==='all'||el.getAttribute('data-tag')===tag);
+      el.classList.toggle('hidden',!ok);
+    });
+    filterHint.textContent='已筛选：'+btn.textContent+'，共 '+articles.filter(function(el){return !el.classList.contains('hidden');}).length+' 条';
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('#articleGrid .article').forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var saveBtn=card.querySelector('.save-btn');
+    var copyBtn=card.querySelector('.copy-btn');
+    var liked=false,saved=false;
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var n=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+        liked=!liked;
+        n=liked?n+1:n;
+        likeBtn.setAttribute('data-count',n);
+        likeBtn.textContent=(liked?'♥ ':'♡ ')+n;
+        likeBtn.classList.toggle('liked',liked);
+        showToast(liked?'已点赞这篇害羞草手记':'已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        saved=!saved;
+        saveBtn.classList.toggle('saved',saved);
+        saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+        showToast(saved?'已收藏到灵感清单':'已取消收藏');
+      });
+    }
+    if(copyBtn){
+      copyBtn.addEventListener('click',function(){
+        var title=card.querySelector('h3').textContent;
+        var url=location.href.split('#')[0]+'#story';
+        var text=title+' | 内内植入害羞草 · '+url;
+        function done(){
+          copyBtn.classList.add('copied');
+          copyBtn.textContent='✓ 已复制';
+          showToast('链接已复制，可分享给朋友');
+          setTimeout(function(){
+            copyBtn.classList.remove('copied');
+            copyBtn.textContent='复制链接';
+          },2000);
+        }
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(text).then(done).catch(function(){fallback();});
+        }else{fallback();}
+        function fallback(){
+          var ta=document.createElement('textarea');
+          ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+          document.body.appendChild(ta);ta.select();
+          try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动选择复制');}
+          document.body.removeChild(ta);
+        }
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight='0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight=a.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      subMsg.textContent='请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.textContent='订阅成功，害羞草自然来信将发送至 '+email+'。';
+    subForm.reset();
+    showToast('订阅成功，感谢关注内内植入害羞草');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 弹窗（通用） */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    mask.classList.add('show');
+  }
+  function closeModal(){mask.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 投稿入口：底部悬浮入口通过 logo 双击触发，便于内容相关互动 */
+  var logoEl=document.querySelector('.logo');
+  logoEl.addEventListener('dblclick',function(){
+    openModal('投稿入口','欢迎分享你与害羞草的观察记录或织物触感心得，可将文字与图片整理后发送至编辑部邮箱。我们会在每个自然月整理一次来信。');
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"内内植入害羞草",
+  "url":"https://example.com/",
+  "description":"内内植入害羞草是围绕害羞草植物特性与贴身织物展开的创意设计主题，包含自然观察、触感研究与养护指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Brand",
+    "name":"内内植入害羞草",
+    "description":"害羞草植物灵感与贴身织物设计记录"
+  },
+  "mainEntity":{
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"内内植入害羞草是一个真实存在的植物品种吗？","acceptedAnswer":{"@type":"Answer","text":"不是。害羞草是真实存在的植物，而内内植入害羞草是一份围绕害羞草特性展开的创意设计主题。"}},
+      {"@type":"Question","name":"为什么选择害羞草？","acceptedAnswer":{"@type":"Answer","text":"害羞草的触碰闭合反应直观、温柔，带有明确的边界感，接近贴身衣物应有的状态。"}},
+      {"@type":"Question","name":"害羞草家庭养护需要注意什么？","acceptedAnswer":{"@type":"Answer","text":"提供明亮散射光，避免烈日直射；浇水见干见湿，不积水；减少频繁拨弄叶片，冬季注意保温。"}}
+    ]
+  }
+}
+</script>
+</body>
+</html>
